@@ -12,9 +12,9 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.10",
-    "@scalar/api-reference": "^1.77.0",
-    "astro": "^7.4.7",
-    "sharp": "^0.35.5"
+    "@astrojs/starlight": "^0.43.3",
+    "@scalar/api-reference": "^1.89.0",
+    "astro": "^7.5.2",
+    "sharp": "^0.35.6"
   }
 }
